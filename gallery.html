@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri | Paradise Resort</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>🌴 Paradise Resort</h1>
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="house.html">Evler</a></li>
+        <li><a href="activities.html">Aktiviteler</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="booking.html">Rezervasyon</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h2 style="text-align:center;">Fotoğraf Galerisi</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Plaj">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb6FD2UjEZq8llvK8NBPQSuzoHW9mTTCE2lQ&s" alt="Havuz">
+    <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b" alt="Spa">
+    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="Oda">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Restoran">
+    <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" alt="Deniz">
+  </div>
+
+  <footer>
+    <p>© 2025 Paradise Resort</p>
+  </footer>
+</body>
+</html>

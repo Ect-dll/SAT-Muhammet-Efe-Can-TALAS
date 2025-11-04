@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aktiviteler | Paradise Resort</title>
+  <link rel="stylesheet" href="style.css">
+    <style>
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.card {
+  width: 300px; /* her kart 300px genişlikte olsun */
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;      /* kartın genişliğine göre ayarlanır */
+  height: 200px;    /* sabit yükseklik */
+  object-fit: cover; /* resmi kırparak orantılı şekilde sığdırır */
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>🌴 Paradise Resort</h1>
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="house.html">Evler</a></li>
+        <li><a href="activities.html">Aktiviteler</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="booking.html">Rezervasyon</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Aktivitelerimiz</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="Evler/rafting.jpg" alt="Su Sporları">
+        <h3>Su Sporları</h3>
+        <p>Jet ski, banana, dalış ve yelkenli keyfi!</p>
+      </div>
+
+      <div class="card">
+        <img src="Evler/masaj.jpg" alt="Spa & Masaj">
+        <h3>Spa & Masaj</h3>
+        <p>Uzak doğu terapileriyle tüm stresini at.</p>
+      </div>
+
+      <div class="card">
+        <img src="Evler/hava.jpg" alt="Açık Hava Sineması">
+        <h3>Açık Hava Sineması</h3>
+        <p>Yıldızların altında film keyfi seni bekliyor.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Paradise Resort</p>
+  </footer>
+</body>
+</html>
